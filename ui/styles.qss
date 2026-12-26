@@ -1,0 +1,339 @@
+/* ULTRON FULLSCREEN NEURAL HUD — Electric Holographic Blue & Deep Obsidian Theme */
+
+QMainWindow, QWidget#RootWidget {
+    background-color: #040812;
+    color: #E2F2FF;
+    font-family: "Consolas", "Segoe UI", monospace;
+    font-size: 12px;
+}
+
+/* ---- TOP HEADER ---- */
+QFrame#TopBar {
+    background-color: #050B18;
+    border-bottom: 1px solid #0E345A;
+}
+
+QLabel#LiveDot {
+    color: #00C8FF;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+QLabel#HeroTitle {
+    color: #38E4FF;
+    font-family: "Consolas", "Segoe UI", monospace;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 10px;
+}
+
+QLabel#HeroSubtitle {
+    color: #3877A6;
+    font-family: "Consolas", monospace;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+QLabel#ClockTime {
+    color: #5CEBFF;
+    font-family: "Consolas", monospace;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+QLabel#ClockDate {
+    color: #5E84A8;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+QPushButton#WindowIconBtn {
+    background-color: #061428;
+    border: 1px solid #12487A;
+    border-radius: 3px;
+    color: #6CCBFF;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 9px;
+}
+
+QPushButton#WindowIconBtn:hover {
+    border-color: #38E4FF;
+    color: #FFFFFF;
+    background-color: #0B274A;
+}
+
+/* ---- LEFT TELEMETRY RAIL ---- */
+QFrame#TelemetryRail {
+    background-color: #050B18;
+    border-right: 1px solid #0D2D4F;
+}
+
+QLabel#SectionTag {
+    color: #29C8FF;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+QFrame#MetricBox {
+    background-color: #071224;
+    border: 1px solid #103256;
+    border-radius: 3px;
+}
+
+QLabel#MetricKey {
+    color: #6E9AC0;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+QLabel#MetricNum {
+    color: #38D8FF;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QLabel#MetricNumCyan {
+    color: #3CFFB8;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+QLabel#MiniStat {
+    color: #709CC2;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+}
+
+QProgressBar#CrimsonThinBar {
+    background-color: #0D1E36;
+    border: none;
+    height: 4px;
+    border-radius: 2px;
+    color: transparent;
+}
+
+QProgressBar#CrimsonThinBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #0066CC, stop:1 #38E4FF);
+    border-radius: 2px;
+}
+
+QProgressBar#CyanThinBar {
+    background-color: #0B2028;
+    border: none;
+    height: 4px;
+    border-radius: 2px;
+    color: transparent;
+}
+
+QProgressBar#CyanThinBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #0B8A72, stop:1 #3CFFB8);
+    border-radius: 2px;
+}
+
+QFrame#ProtocolPlate {
+    background-color: #061326;
+    border: 1px solid #124472;
+    border-radius: 3px;
+}
+
+QLabel#PlateTitle {
+    color: #4D82AD;
+    font-family: "Consolas", monospace;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+QLabel#PlateValue {
+    color: #38E4FF;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+QLabel#PlateValue[state="ok"] {
+    color: #3CFFB8;
+}
+
+QLabel#PlateValue[state="warn"] {
+    color: #FFB830;
+}
+
+/* ---- RIGHT ACTIVITY & VOICE PANEL ---- */
+QFrame#RightPanel {
+    background-color: #050B18;
+    border-left: 1px solid #0D2D4F;
+}
+
+QTextEdit#ActivityLog {
+    background-color: #050D1C;
+    border: 1px solid #0E3054;
+    border-radius: 4px;
+    color: #D4ECFF;
+    font-family: "Consolas", "Segoe UI", monospace;
+    font-size: 11px;
+    padding: 10px;
+    selection-background-color: #0E4D8A;
+}
+
+/* ---- HITL CONFIRMATION PANEL ---- */
+QFrame#ConfirmBanner {
+    background-color: #16180B;
+    border: 1px solid #FFAE24;
+    border-radius: 4px;
+}
+
+QLabel#ConfirmTitle {
+    color: #FFC145;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+QLabel#ConfirmDetails {
+    color: #F4EEDB;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+}
+
+QPushButton#ApproveBtn {
+    background-color: #0B4A38;
+    border: 1px solid #3CFFB8;
+    border-radius: 3px;
+    color: #E8FFF9;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 7px 10px;
+}
+
+QPushButton#ApproveBtn:hover {
+    background-color: #126A50;
+}
+
+QPushButton#DenyBtn {
+    background-color: #3F1522;
+    border: 1px solid #FF5566;
+    border-radius: 3px;
+    color: #FFE8EA;
+    font-family: "Consolas", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 7px 10px;
+}
+
+QPushButton#DenyBtn:hover {
+    background-color: #5C1D30;
+}
+
+/* ---- SINGLE PRIMARY VOICE BUTTON ---- */
+QPushButton#VoiceListenBtn {
+    background-color: #071D36;
+    border: 1px solid #00C8FF;
+    border-radius: 4px;
+    color: #6CEBFF;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 14px 12px;
+}
+
+QPushButton#VoiceListenBtn:hover {
+    background-color: #0B2E54;
+    border-color: #7DF0FF;
+    color: #FFFFFF;
+}
+
+QPushButton#VoiceListenBtn[mode="listening"] {
+    background-color: #09352B;
+    border: 2px solid #3CFFB8;
+    color: #FFFFFF;
+}
+
+QPushButton#VoiceListenBtn[mode="muted"] {
+    background-color: #160E16;
+    border: 1px solid #593545;
+    color: #8A7A88;
+}
+
+QPushButton#VoiceListenBtn[mode="thinking"] {
+    background-color: #102444;
+    border: 1px solid #5CEBFF;
+    color: #A8F4FF;
+}
+
+QPushButton#VoiceListenBtn[mode="speaking"] {
+    background-color: #09254A;
+    border: 1px solid #38E4FF;
+    color: #B4F4FF;
+}
+
+QPushButton#VoiceListenBtn[mode="sleep"] {
+    background-color: #050E1C;
+    border: 1px solid #183E66;
+    color: #4D7CA6;
+}
+
+QPushButton#SubtleActionBtn {
+    background-color: #07172E;
+    border: 1px solid #16558F;
+    border-radius: 3px;
+    color: #7CE8FF;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 8px 10px;
+}
+
+QPushButton#SubtleActionBtn:hover {
+    border-color: #38E4FF;
+    color: #FFFFFF;
+}
+
+/* ---- SLIM FOOTER BAR ---- */
+QFrame#FooterBar {
+    background-color: #040914;
+    border-top: 1px solid #0C2A4A;
+}
+
+QLabel#FooterText {
+    color: #4E769B;
+    font-family: "Consolas", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+QScrollBar:vertical {
+    background-color: #050D1C;
+    width: 6px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #12406E;
+    border-radius: 3px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #00B4FF;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}

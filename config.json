@@ -1,0 +1,440 @@
+{
+  "assistant": {
+    "name": "ULTRON",
+    "startup_greeting": "Welcome, Boss. Ultron is online and ready to conquer the world.",
+    "default_language": "auto",
+    "max_history_turns": 6
+  },
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": "llama3.2:3b",
+    "fallback_models": [
+      "llama3.1:8b",
+      "qwen3:8b",
+      "qwen2.5:7b",
+      "phi4-mini:latest"
+    ],
+    "timeout_seconds": 120,
+    "temperature": 0.15,
+    "keep_alive": "30m",
+    "num_ctx": 2048,
+    "num_predict": 140
+  },
+  "stt": {
+    "engine": "faster-whisper",
+    "model_size": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 6,
+    "beam_size": 1,
+    "language": null,
+    "local_files_only": true,
+    "model_cache_dir": "models/whisper",
+    "sample_rate": 16000,
+    "silence_threshold": 0.011,
+    "silence_duration_sec": 0.45,
+    "max_record_seconds": 9.0,
+    "input_device": null
+  },
+  "tts": {
+    "engine": "auto",
+    "piper_model_path": "",
+    "voice_preference": [
+      "David",
+      "Mark",
+      "George",
+      "Zira",
+      "Andika",
+      "Gadis"
+    ],
+    "rate": 195,
+    "volume": 0.96,
+    "ultron_dsp": {
+      "enabled": true,
+      "pitch_shift_semitones": -2.2,
+      "tempo_multiplier": 1.0,
+      "metallic_mix": 0.26,
+      "comb_delay_ms": 4.8,
+      "comb_feedback": 0.34,
+      "ring_mod_hz": 56.0,
+      "ring_mod_mix": 0.10
+    }
+  },
+  "holodesk": {
+    "camera_index": 0,
+    "camera_width": 960,
+    "camera_height": 540,
+    "pinch_threshold": 0.058,
+    "default_pattern": "ultron_suit",
+    "hide_acer_quickpanel": true
+  },
+  "sleep_wake": {
+    "turn_off_display": true,
+    "clap_mode": "single_or_double",
+    "clap_peak_threshold": 0.25,
+    "clap_energy_ratio": 6.0,
+    "clap_highfreq_ratio": 0.35,
+    "double_clap_window_sec": 0.85,
+    "wake_listen_seconds": 3.5,
+    "wake_phrases": [
+      "come on ultron wake up",
+      "come on ultron",
+      "c'mon ultron wake up",
+      "come ultron wake up",
+      "ultron wake up",
+      "wake up ultron",
+      "ultron bangun",
+      "bangun ultron",
+      "ayo ultron bangun",
+      "hey ultron",
+      "hai ultron"
+    ]
+  },
+  "safety": {
+    "require_confirmation_for": [
+      "email_send",
+      "whatsapp_send",
+      "os_sleep",
+      "open_executable",
+      "open_outside_allowed_dirs",
+      "open_unlisted_app"
+    ],
+    "confirmation_timeout_seconds": 120,
+    "allowed_directories": [
+      "Documents",
+      "Desktop",
+      "Downloads",
+      "Pictures",
+      "Music",
+      "Videos"
+    ],
+    "allowed_apps": {
+      "antigravity": {
+        "display_name": "Antigravity",
+        "aliases": ["antigravity", "anti gravity"],
+        "shortcuts": ["antigravity"],
+        "executables": [
+          "%LOCALAPPDATA%\\Programs\\Antigravity\\Antigravity.exe",
+          "%LOCALAPPDATA%\\Antigravity\\Antigravity.exe"
+        ]
+      },
+      "antigravity ide": {
+        "display_name": "Antigravity IDE",
+        "aliases": ["antigravity ide", "anti gravity ide", "antigravity i d e"],
+        "shortcuts": ["antigravity ide"],
+        "executables": [
+          "%LOCALAPPDATA%\\Programs\\Antigravity IDE\\Antigravity.exe",
+          "%LOCALAPPDATA%\\Programs\\Antigravity\\Antigravity.exe"
+        ]
+      },
+      "microsoft edge": {
+        "display_name": "Microsoft Edge",
+        "aliases": ["microsoft edge", "ms edge", "edge"],
+        "shortcuts": ["microsoft edge"],
+        "executables": [
+          "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+          "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",
+          "msedge.exe"
+        ]
+      },
+      "dbeaver": {
+        "display_name": "DBeaver",
+        "aliases": ["dbeaver", "d beaver", "the beaver", "db beaver", "dbeaver ce"],
+        "shortcuts": ["dbeaver"],
+        "executables": [
+          "C:\\Program Files\\DBeaver\\dbeaver.exe",
+          "%LOCALAPPDATA%\\DBeaver\\dbeaver.exe",
+          "dbeaver.exe"
+        ]
+      },
+      "ollama": {
+        "display_name": "Ollama",
+        "aliases": ["ollama", "olama", "o lama"],
+        "shortcuts": ["ollama"],
+        "executables": [
+          "%LOCALAPPDATA%\\Programs\\Ollama\\ollama app.exe",
+          "%LOCALAPPDATA%\\Programs\\Ollama\\ollama.exe",
+          "ollama.exe"
+        ]
+      },
+      "epic games launcher": {
+        "display_name": "Epic Games Launcher",
+        "aliases": ["epic games launcher", "epic games", "epic game", "epic launcher"],
+        "shortcuts": ["epic games launcher", "epic games"],
+        "executables": [
+          "C:\\Program Files (x86)\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe",
+          "C:\\Program Files (x86)\\Epic Games\\Launcher\\Portal\\Binaries\\Win32\\EpicGamesLauncher.exe"
+        ]
+      },
+      "death stranding": {
+        "display_name": "Death Stranding",
+        "aliases": ["death stranding", "dead stranding", "death standing"],
+        "shortcuts": ["death stranding"],
+        "executables": []
+      },
+      "postman": {
+        "display_name": "Postman",
+        "aliases": ["postman", "post man"],
+        "shortcuts": ["postman"],
+        "executables": [
+          "%LOCALAPPDATA%\\Postman\\Postman.exe",
+          "%LOCALAPPDATA%\\Postman\\app-*\\Postman.exe"
+        ]
+      },
+      "free download manager": {
+        "display_name": "Free Download Manager",
+        "aliases": ["free download manager", "free download", "fdm"],
+        "shortcuts": ["free download manager", "fdm"],
+        "executables": [
+          "C:\\Program Files\\Softdeluxe\\Free Download Manager\\fdm.exe",
+          "C:\\Program Files (x86)\\Softdeluxe\\Free Download Manager\\fdm.exe",
+          "%LOCALAPPDATA%\\Softdeluxe\\Free Download Manager\\fdm.exe"
+        ]
+      },
+      "discord": {
+        "display_name": "Discord",
+        "aliases": ["discord", "dis cord", "diskord"],
+        "shortcuts": ["discord"],
+        "executables": [
+          "%LOCALAPPDATA%\\Discord\\app-*\\Discord.exe",
+          "%LOCALAPPDATA%\\Discord\\Update.exe"
+        ]
+      },
+      "powerpoint": {
+        "display_name": "PowerPoint",
+        "aliases": ["powerpoint", "power point", "microsoft powerpoint", "ms powerpoint", "ppt"],
+        "shortcuts": ["powerpoint", "microsoft powerpoint"],
+        "executables": [
+          "C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE",
+          "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\POWERPNT.EXE",
+          "POWERPNT.EXE"
+        ]
+      },
+      "google chrome": {
+        "display_name": "Google Chrome",
+        "aliases": ["google chrome", "chrome", "krom"],
+        "shortcuts": ["google chrome", "chrome"],
+        "executables": [
+          "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+          "chrome.exe"
+        ]
+      },
+      "docker desktop": {
+        "display_name": "Docker Desktop",
+        "aliases": ["docker desktop", "docker", "doker"],
+        "shortcuts": ["docker desktop", "docker"],
+        "executables": [
+          "C:\\Program Files\\Docker\\Docker\\Docker Desktop.exe"
+        ]
+      },
+      "god of war ragnarok": {
+        "display_name": "God of War Ragnarok",
+        "aliases": ["god of war ragnarok", "god of war ragnarök", "god of war", "gow ragnarok", "gow"],
+        "shortcuts": ["god of war ragnarök", "god of war ragnarok", "god of war"],
+        "executables": []
+      },
+      "power bi desktop": {
+        "display_name": "Power BI Desktop",
+        "aliases": ["power bi desktop", "power bi", "powerbi", "power b i", "pbi"],
+        "shortcuts": ["power bi desktop", "power bi"],
+        "executables": [
+          "C:\\Program Files\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe",
+          "C:\\Program Files (x86)\\Microsoft Power BI Desktop\\bin\\PBIDesktop.exe"
+        ]
+      },
+      "excel": {
+        "display_name": "Excel",
+        "aliases": ["microsoft excel", "ms excel", "excel", "exel"],
+        "shortcuts": ["excel", "microsoft excel"],
+        "executables": [
+          "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+          "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+          "EXCEL.EXE"
+        ]
+      },
+      "visual studio code": {
+        "display_name": "Visual Studio Code",
+        "aliases": ["visual studio code", "vs code", "vscode", "v s code"],
+        "shortcuts": ["visual studio code"],
+        "executables": [
+          "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe",
+          "C:\\Program Files\\Microsoft VS Code\\Code.exe",
+          "code.cmd",
+          "code"
+        ]
+      },
+      "steam": {
+        "display_name": "Steam",
+        "aliases": ["steam", "stim"],
+        "shortcuts": ["steam"],
+        "executables": [
+          "C:\\Program Files (x86)\\Steam\\steam.exe",
+          "C:\\Program Files\\Steam\\steam.exe"
+        ]
+      },
+      "github desktop": {
+        "display_name": "GitHub Desktop",
+        "aliases": ["github desktop", "git hub desktop", "github", "git hub"],
+        "shortcuts": ["github desktop"],
+        "executables": [
+          "%LOCALAPPDATA%\\GitHubDesktop\\GitHubDesktop.exe",
+          "%LOCALAPPDATA%\\GitHubDesktop\\app-*\\GitHubDesktop.exe"
+        ]
+      },
+      "word": {
+        "display_name": "Word",
+        "aliases": ["microsoft word", "ms word", "word"],
+        "shortcuts": ["word", "microsoft word"],
+        "executables": [
+          "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+          "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+          "WINWORD.EXE"
+        ]
+      },
+      "vlc media player": {
+        "display_name": "VLC media player",
+        "aliases": ["vlc media player", "vlc player", "vlc", "v l c"],
+        "shortcuts": ["vlc media player", "vlc"],
+        "executables": [
+          "C:\\Program Files\\VideoLAN\\VLC\\vlc.exe",
+          "C:\\Program Files (x86)\\VideoLAN\\VLC\\vlc.exe",
+          "vlc.exe"
+        ]
+      },
+      "jupyter notebook": {
+        "display_name": "Jupyter Notebook",
+        "aliases": ["jupyter notebook", "jupiter notebook", "jupyter", "jupiter"],
+        "shortcuts": ["jupyter notebook", "jupyter"],
+        "executables": [
+          "jupyter-notebook.exe",
+          "jupyter-notebook"
+        ]
+      },
+      "zoom workplace": {
+        "display_name": "Zoom Workplace",
+        "aliases": ["zoom workplace", "zoom meeting", "zoom"],
+        "shortcuts": ["zoom workplace", "zoom"],
+        "executables": [
+          "%APPDATA%\\Zoom\\bin\\Zoom.exe",
+          "C:\\Program Files\\Zoom\\bin\\Zoom.exe",
+          "C:\\Program Files (x86)\\Zoom\\bin\\Zoom.exe"
+        ]
+      },
+      "winrar": {
+        "display_name": "WinRAR",
+        "aliases": ["winrar", "win rar", "winra"],
+        "shortcuts": ["winrar"],
+        "executables": [
+          "C:\\Program Files\\WinRAR\\WinRAR.exe",
+          "C:\\Program Files (x86)\\WinRAR\\WinRAR.exe"
+        ]
+      },
+      "laragon": {
+        "display_name": "Laragon",
+        "aliases": ["laragon", "lara gon", "laragone"],
+        "shortcuts": ["laragon"],
+        "executables": [
+          "C:\\laragon\\laragon.exe",
+          "D:\\laragon\\laragon.exe"
+        ]
+      },
+      "hogwarts legacy": {
+        "display_name": "Hogwarts Legacy",
+        "aliases": ["hogwarts legacy", "hogwart legacy", "hogwarts", "hogwart"],
+        "shortcuts": ["hogwarts legacy", "hogwarts"],
+        "executables": []
+      },
+      "mendeley reference manager": {
+        "display_name": "Mendeley Reference Manager",
+        "aliases": ["mendeley reference manager", "mendeley reference", "mendeley", "mendelay", "mendele"],
+        "shortcuts": ["mendeley reference manager", "mendeley"],
+        "executables": [
+          "%LOCALAPPDATA%\\Programs\\Mendeley Reference Manager\\Mendeley Reference Manager.exe",
+          "C:\\Program Files\\Mendeley Reference Manager\\Mendeley Reference Manager.exe"
+        ]
+      },
+      "blender 5.3": {
+        "display_name": "Blender 5.3",
+        "aliases": ["blender 5.3", "blender 5 3", "blender"],
+        "shortcuts": ["blender 5.3", "blender"],
+        "executables": [
+          "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+          "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender-launcher.exe",
+          "blender.exe"
+        ]
+      },
+      "notepad": {
+        "display_name": "Notepad",
+        "aliases": ["notepad"],
+        "shortcuts": ["notepad"],
+        "executables": ["notepad.exe"]
+      },
+      "calculator": {
+        "display_name": "Calculator",
+        "aliases": ["calculator", "kalkulator"],
+        "shortcuts": ["calculator"],
+        "executables": ["calc.exe"]
+      },
+      "explorer": {
+        "display_name": "File Explorer",
+        "aliases": ["file explorer", "explorer"],
+        "shortcuts": ["file explorer"],
+        "executables": ["explorer.exe"]
+      },
+      "paint": {
+        "display_name": "Paint",
+        "aliases": ["paint", "mspaint"],
+        "shortcuts": ["paint"],
+        "executables": ["mspaint.exe"]
+      },
+      "cmd": {
+        "display_name": "Command Prompt",
+        "aliases": ["command prompt", "cmd"],
+        "shortcuts": ["command prompt"],
+        "executables": ["cmd.exe"]
+      },
+      "terminal": {
+        "display_name": "Terminal",
+        "aliases": ["windows terminal", "terminal"],
+        "shortcuts": ["terminal", "windows terminal"],
+        "executables": ["wt.exe"]
+      },
+      "task manager": {
+        "display_name": "Task Manager",
+        "aliases": ["task manager"],
+        "shortcuts": ["task manager"],
+        "executables": ["taskmgr.exe"]
+      },
+      "snipping tool": {
+        "display_name": "Snipping Tool",
+        "aliases": ["snipping tool"],
+        "shortcuts": ["snipping tool"],
+        "executables": ["SnippingTool.exe"]
+      }
+    }
+  },
+  "browser": {
+    "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "search_engine_url": "https://www.google.com/search?q={query}"
+  },
+  "email": {
+    "mode": "playwright_web",
+    "web_provider": "gmail",
+    "profile_dir": "data/browser_profiles/email",
+    "imap_host": "imap.gmail.com",
+    "imap_port": 993,
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587
+  },
+  "whatsapp": {
+    "profile_dir": "data/browser_profiles/whatsapp",
+    "headless": false
+  },
+  "security_audit": {
+    "timeout_seconds": 10,
+    "max_redirects": 5,
+    "block_private_ips": true,
+    "user_agent": "ULTRON-Passive-Posture-Inspector/1.0 (Read-Only)"
+  }
+}

@@ -1,0 +1,70 @@
+# ============================================================
+# ULTRON Local AI Assistant — GitHub Security & Hygiene Ignore
+# ============================================================
+
+# Python virtual environments & bytecode caches
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Secrets, credentials & private configs (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+config.local.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.secret
+*.secrets
+secrets.json
+secrets.yaml
+secrets.yml
+*credentials*.json
+*token*.json
+id_rsa*
+id_ed25519*
+
+# Private local runtime data, browser sessions & personal outputs (NEVER COMMIT)
+data/
+logs/
+models/
+exports/
+reports/
+
+# Temporary, audio & database artifacts
+*.log
+*.log.*
+*.tmp
+*.bak
+*.swp
+*.swo
+*.wav
+*.mp3
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & IDE workspace files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.sublime-*
