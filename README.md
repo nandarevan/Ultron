@@ -1,4 +1,4 @@
-# ULTRON — 100% Local Privacy-First AI Assistant & AR 3D Holo-Desk
+# ULTRON: 100% Local Privacy-First AI Assistant & AR 3D Holo-Desk
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2011-0078D6?logo=windows)
 ![Python](https://img.shields.io/badge/Python-3.11%2B%20%7C%203.15-3776AB?logo=python)
@@ -30,7 +30,7 @@
   4. `ARC REACTOR` (4 parts)
   5. `CYBER JET` (5 parts)
   6. `SUPERCAR 3D` (5 parts)
-- **Manual 5-Pose → 5-Flight Motion Studio** (for **Ultron Armor** & **Batman Armor**): Choose 1 of 5 distinct 3D action poses first, then unlock 5 live flight animations — zero auto-selection and zero auto-save.
+- **Manual 5-Pose → 5-Flight Motion Studio** (for **Ultron Armor** & **Batman Armor**): Choose 1 of 5 distinct 3D action poses first, then unlock 5 live flight animations (with zero auto-selection and zero auto-save).
 - **Blender-Ready 3D Export:** Say *"save to my computer"* to trigger the holographic save animation and export **Wavefront `.obj` + companion `.mtl` (colored materials) + 3D-printable `.stl` + `.png` snapshot** into `Ultron/exports/`.
 
 ### 3. Bilingual Offline Voice Pipeline (`core/stt_engine.py`, `core/tts_engine.py`)
@@ -59,10 +59,10 @@
 | :--- | :--- | :--- |
 | **OS** | Windows 10 (64-bit) | Windows 11 (64-bit) |
 | **CPU** | 4-core x64 (Intel Core i5 / AMD Ryzen 5 or equivalent) | 6+ cores (smooth CPU `faster-whisper` STT + MediaPipe hand tracking) |
-| **RAM** | 8 GB RAM (using compact 3B models like `llama3.2:3b`) | 16 GB+ RAM (comfortable for 7B–8B models + AR 3D Holo-Desk) |
-| **GPU / VRAM** | Integrated GPU / CPU-only *(Ollama runs slower without GPU)* | Dedicated GPU with 6–8 GB+ VRAM *(handled natively by Ollama — no manual CUDA Toolkit changes needed)* |
-| **Storage** | ~4 GB free space (`venv` + Whisper `small` + 3B Ollama model) | 8–10 GB+ free SSD space (for 7B–8B models & 3D exports) |
-| **Python** | Python 3.11+ (isolated inside `Ultron\venv`) | Python 3.11 – 3.15 |
+| **RAM** | 8 GB RAM (using compact 3B models like `llama3.2:3b`) | 16 GB+ RAM (comfortable for 7B to 8B models + AR 3D Holo-Desk) |
+| **GPU / VRAM** | Integrated GPU / CPU only *(Ollama runs slower without GPU)* | Dedicated GPU with 6 to 8 GB+ VRAM *(handled natively by Ollama, no manual CUDA Toolkit changes needed)* |
+| **Storage** | ~4 GB free space (`venv` + Whisper `small` + 3B Ollama model) | 8 to 10 GB+ free SSD space (for 7B to 8B models & 3D exports) |
+| **Python** | Python 3.11+ (isolated inside `Ultron\venv`) | Python 3.11 to 3.15 |
 | **Local LLM** | [Ollama](https://ollama.com/) at `http://localhost:11434` (`llama3.2:3b`) | Ollama with `llama3.1:8b` or `qwen2.5:7b` |
 | **Peripherals** | Microphone (voice & clap wake) | Microphone + 720p+ Webcam (for AR 3D Holo-Desk hand tracking) |
 
@@ -80,7 +80,7 @@ cd Ultron
 Install [Ollama for Windows](https://ollama.com/), ensure it is running, and pull a local model:
 ```powershell
 ollama pull llama3.2:3b
-# Or pull a larger 7B/8B model if you have 6-8 GB+ VRAM and 16 GB RAM:
+# Or pull a larger 7B/8B model if you have 6 to 8 GB+ VRAM and 16 GB RAM:
 # ollama pull llama3.1:8b
 # ollama pull qwen2.5:7b
 ollama list
@@ -118,9 +118,9 @@ cd C:\Users\<YourUser>\...\Ultron
 ```
 
 **Optional CLI Flags:**
-- `--windowed` — Launch maximized in a window instead of fullscreen.
-- `--no-greeting` — Launch without speaking the startup greeting.
-- `--check-health` — Print local Ollama, STT, CPU/RAM, and GPU health and exit.
+- `--windowed`: Launch maximized in a window instead of fullscreen.
+- `--no-greeting`: Launch without speaking the startup greeting.
+- `--check-health`: Print local Ollama, STT, CPU/RAM, and GPU health and exit.
 
 ---
 
@@ -199,4 +199,4 @@ Ultron/
 
 ## Author
 
-**Nanda Revan Saputro** — © 2026
+**Nanda Revan Saputro** (© 2026)
